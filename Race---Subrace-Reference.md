@@ -5,7 +5,7 @@ http://gdnd.wikidot.com/race:aarakocra
 ### Aasimar ###
 http://gdnd.wikidot.com/race:aasimar
 
-### Bugbear (Potentially Unbalanced!) ###
+### Bugbear ###
 http://gdnd.wikidot.com/race:bug-bear
 
 ### Dragonborn ###
@@ -22,4 +22,7 @@ http://gdnd.wikidot.com/race:elf
 
 ### Tiefling ###
 http://gdnd.wikidot.com/race:tiefling  
-Note: You have the option to replace
+
+### Firbolg ###
+http://gdnd.wikidot.com/race:firbolg  
+Additional info from Volo:
