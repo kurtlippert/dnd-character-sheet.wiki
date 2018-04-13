@@ -20,9 +20,70 @@ http://gdnd.wikidot.com/race:dwarf
 https://www.dndbeyond.com/characters/races/elf
 http://gdnd.wikidot.com/race:elf
 
-### Tiefling ###
-http://gdnd.wikidot.com/race:tiefling  
-
 ### Firbolg ###
 http://gdnd.wikidot.com/race:firbolg  
-Additional info from Volo:
+Additional info from Volo:  
+
+![Firbolg Adventures](https://github.com/kurtlippert/dnd-character-sheet/blob/master/screens/firbolg_adventures.png)  
+
+![Firbolg Classes](https://github.com/kurtlippert/dnd-character-sheet/blob/master/screens/firbolg_classes.png)  
+
+### Genasi ###
+http://gdnd.wikidot.com/race:genasi  
+
+### Gnome ###
+https://www.dndbeyond.com/characters/races/gnome  
+http://gdnd.wikidot.com/race:gnome
+
+### Goblins ###
+http://gdnd.wikidot.com/race:goblin-volos
+
+### Goliath ###
+http://gdnd.wikidot.com/race:goliath
+
+### Half-Elf ###
+https://www.dndbeyond.com/characters/races/half-elf  
+http://gdnd.wikidot.com/race:half-elf
+
+### Halfling ###
+https://www.dndbeyond.com/characters/races/halfling  
+http://gdnd.wikidot.com/race:halfling
+
+### Half-Orc ###
+https://www.dndbeyond.com/characters/races/half-orc
+http://gdnd.wikidot.com/race:half-orc
+
+### Hobgoblin ###
+http://gdnd.wikidot.com/race:hobgoblin  
+
+### Human ###
+https://www.dndbeyond.com/characters/races/human  
+http://gdnd.wikidot.com/race:human
+
+### Kenku ###
+http://gdnd.wikidot.com/race:kenku
+
+### Kobold ###
+http://gdnd.wikidot.com/race:kobold
+
+### Lizardfolk ###
+http://gdnd.wikidot.com/race:lizardfolk
+
+### Orc ###
+http://gdnd.wikidot.com/race:orc
+
+### Tabaxi ###
+http://gdnd.wikidot.com/race:tabaxi-vg
+
+### Tiefling ###
+https://www.dndbeyond.com/characters/races/tiefling  
+http://gdnd.wikidot.com/race:tiefling  
+
+### Tortle ###
+http://gdnd.wikidot.com/race:tortle
+
+### Triton ###
+http://gdnd.wikidot.com/race:triton
+
+### Yuan-ti Pureblood ###
+http://gdnd.wikidot.com/race:yuan-ti-pureblood
